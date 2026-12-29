@@ -259,7 +259,7 @@ py -3 sync_presets.py --with-community
 
 LumaFilm 是一款由个人独立开发和维护的免费摄影软件。所有功能均可免费使用，无广告、无订阅、无付费功能。
 
-如果你喜欢这个项目，欢迎通过 [Star](https://github.com/SunVictor23/LumaFilm)、[提交 Issue](https://github.com/SunVictor23/LumaFilm/issues)、反馈问题或分享使用经验支持它。你也可以自愿请开发者喝一杯咖啡 ☕
+如果你喜欢这个项目，欢迎通过 [Star](https://github.com/SunVictor23/LumaFilm)、[提交 Issue](https://github.com/SunVictor23/LumaFilm/issues)、反馈问题或分享使用经验支持它。你也可以自愿请开发者喝一杯咖啡 ☕ (微信支付)
 
 <a href="docs/wechat-pay.png"><img src="docs/wechat-pay.png" alt="微信收款码" width="240"></a>
 

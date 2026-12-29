@@ -259,7 +259,7 @@ The applications are distributed as binaries only. The separate preset script ma
 
 LumaFilm is an independently developed and maintained free photo editor. All features are available without ads, subscriptions, or paid upgrades.
 
-If you enjoy LumaFilm, you can support it by starring the project, [opening an issue](https://github.com/SunVictor23/LumaFilm/issues), reporting a bug, or sharing your experience. You can also choose to buy the developer a coffee ☕
+If you enjoy LumaFilm, you can support it by starring the project, [opening an issue](https://github.com/SunVictor23/LumaFilm/issues), reporting a bug, or sharing your experience. You can also choose to buy the developer a coffee ☕ (WeChat Pay)
 
 <a href="docs/wechat-pay.png"><img src="docs/wechat-pay.png" alt="WeChat Pay QR code" width="240"></a>
 
