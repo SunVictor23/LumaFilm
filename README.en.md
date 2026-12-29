@@ -261,4 +261,6 @@ LumaFilm is an independently developed and maintained free photo editor. All fea
 
 If you enjoy LumaFilm, you can support it by starring the project, [opening an issue](https://github.com/SunVictor23/LumaFilm/issues), reporting a bug, or sharing your experience. You can also choose to buy the developer a coffee ☕
 
+<a href="docs/wechat-pay.png"><img src="docs/wechat-pay.png" alt="WeChat Pay QR code" width="240"></a>
+
 Tips are entirely voluntary. They do not purchase software or services, additional features, filters, priority support, or exclusive benefits. Everyone receives the same features and updates regardless of whether they tip.

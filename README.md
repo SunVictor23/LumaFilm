@@ -261,4 +261,6 @@ LumaFilm 是一款由个人独立开发和维护的免费摄影软件。所有�
 
 如果你喜欢这个项目，欢迎通过 [Star](https://github.com/SunVictor23/LumaFilm)、[提交 Issue](https://github.com/SunVictor23/LumaFilm/issues)、反馈问题或分享使用经验支持它。你也可以自愿请开发者喝一杯咖啡 ☕
 
+<a href="docs/wechat-pay.png"><img src="docs/wechat-pay.png" alt="微信收款码" width="240"></a>
+
 打赏完全自愿，不构成购买软件或服务，不提供任何额外功能、滤镜、优先支持或其他专属权益。无论是否打赏，所有用户均享有相同的软件功能和更新。
