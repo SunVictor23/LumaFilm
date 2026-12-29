@@ -251,8 +251,6 @@ Here **Daybreak** is the reference and three photos are selected. Choose **Batch
 
 LumaFilm is independently maintained by [SunVictor23](https://github.com/SunVictor23).
 
-**Commercial photography and paid retouching are allowed.** Individuals, photographers, studios, and businesses can edit photos they have rights to use, deliver client work, sell finished images, and create advertising and product photography. The developer does not require credit on finished images or a share of the proceeds.
-
 **Commercializing the software or code itself requires prior written permission from the rights holder.** This includes rebranding for resale, paid redistribution or bundling, advertising inside the software, integration into commercial products, and selling access to the software, online editing services, or APIs. Unmodified installers may be shared free of charge for noncommercial purposes with all notices intact.
 
 The applications are distributed as binaries only. The separate preset script may be read, modified, and shared free of charge for noncommercial purposes with its notice intact. See the script header for details. Third-party components, photos, and external filters retain their own licenses. See the terms and credits in the app settings.
