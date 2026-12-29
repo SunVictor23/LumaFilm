@@ -1,0 +1,11 @@
+.DS_Store
+*.apk
+*.dmg
+.cache-v1/
+LumaFilm-Presets/
+__pycache__/
+*.py[cod]
+*.[nN][cC][pP]
+*.[nN][pP][23]
+*.lumafilm
+*.cube
